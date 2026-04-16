@@ -1,0 +1,346 @@
+/* =======================
+   DARK MODE BASE
+======================= */
+
+body.dark-theme {
+    background: linear-gradient(135deg, #0b1020, #121a30, #18233f);
+    color: #ffffff;
+}
+
+
+/* =======================
+   NAVBAR
+======================= */
+
+body.dark-theme .navbar {
+    background: rgba(10, 14, 28, 0.82);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =======================
+   PAGE WRAPPERS
+======================= */
+
+body.dark-theme .dashboard-page,
+body.dark-theme .worldometer-page,
+body.dark-theme .daywise-page,
+body.dark-theme .fullgrouped-page,
+body.dark-theme .covidclean-page,
+body.dark-theme .usacounty-page,
+body.dark-theme .latest-page,
+body.dark-theme .profile-page {
+    background: transparent;
+}
+
+
+/* =======================
+   GLASS CARDS
+======================= */
+
+body.dark-theme .dashboard-card,
+body.dark-theme .worldometer-card,
+body.dark-theme .daywise-card,
+body.dark-theme .covidclean-card,
+body.dark-theme .fullgrouped-card,
+body.dark-theme .usacounty-card,
+body.dark-theme .latest-card,
+body.dark-theme .profile-card {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.03));
+    backdrop-filter: blur(16px);
+    border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.38);
+}
+
+
+/* =======================
+   HEADINGS
+======================= */
+
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3 {
+    background: linear-gradient(90deg, #22d3ee, #60a5fa, #22d3ee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* =======================
+   TEXT
+======================= */
+
+body.dark-theme p,
+body.dark-theme span,
+body.dark-theme label,
+body.dark-theme strong,
+body.dark-theme small {
+    color: #dbeafe;
+}
+
+
+/* =======================
+   SEARCH BOX
+======================= */
+
+body.dark-theme .search-box,
+body.dark-theme input[type="text"],
+body.dark-theme input[type="search"] {
+    background: rgba(255, 255, 255, 0.06);
+    color: #f8fbff;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+body.dark-theme .search-box::placeholder,
+body.dark-theme input[type="text"]::placeholder,
+body.dark-theme input[type="search"]::placeholder {
+    color: rgba(219, 234, 254, 0.52);
+}
+
+body.dark-theme .search-box:focus,
+body.dark-theme input[type="text"]:focus,
+body.dark-theme input[type="search"]:focus {
+    outline: none;
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.12);
+}
+
+
+/* =======================
+   BUTTONS
+======================= */
+
+body.dark-theme .pagination button,
+body.dark-theme .theme-toggle-btn,
+body.dark-theme .dropdown-item,
+body.dark-theme .profile-btn {
+    background: linear-gradient(135deg, #38bdf8, #22d3ee);
+    color: #06121f;
+    border: none;
+}
+
+body.dark-theme .pagination button:hover,
+body.dark-theme .theme-toggle-btn:hover,
+body.dark-theme .profile-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(56, 189, 248, 0.28);
+}
+
+body.dark-theme .active-link {
+    background: linear-gradient(135deg, #22d3ee, #38bdf8);
+    color: #06121f !important;
+}
+
+
+/* =======================
+   TABLE - GLOBAL DARK FIX
+======================= */
+
+body.dark-theme table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: transparent !important;
+    color: #eaf4ff !important;
+}
+
+body.dark-theme thead,
+body.dark-theme tbody,
+body.dark-theme tr {
+    background: transparent;
+}
+
+body.dark-theme thead tr {
+    background: linear-gradient(135deg, #2f57d4, #4fa8ff) !important;
+}
+
+body.dark-theme th {
+    background: transparent !important;
+    color: #22e7f2 !important;
+    font-weight: 700;
+    text-align: left;
+    padding: 16px 14px;
+    font-size: 15px;
+    border: none;
+}
+
+body.dark-theme td {
+    background: rgba(15, 23, 42, 0.72) !important;
+    color: #e6f1ff !important;
+    padding: 15px 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    text-align: left;
+    font-weight: 500;
+}
+
+
+/* row hover */
+
+body.dark-theme tbody tr:hover td {
+    background: rgba(30, 41, 59, 0.95) !important;
+    color: #ffffff !important;
+}
+
+
+/* first and last cell radius */
+
+body.dark-theme tbody tr td:first-child {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+body.dark-theme tbody tr td:last-child {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+
+/* =======================
+   COVID CLEAN PAGE SPECIAL FIX
+======================= */
+
+body.dark-theme .covidclean-card table,
+body.dark-theme .covidclean-card thead,
+body.dark-theme .covidclean-card tbody,
+body.dark-theme .covidclean-card tr,
+body.dark-theme .covidclean-card th,
+body.dark-theme .covidclean-card td {
+    color: #eaf4ff !important;
+}
+
+body.dark-theme .covidclean-card tbody tr {
+    background: transparent !important;
+}
+
+body.dark-theme .covidclean-card td {
+    background: rgba(11, 18, 32, 0.88) !important;
+}
+
+body.dark-theme .covidclean-card tbody tr:hover td {
+    background: rgba(20, 30, 50, 0.98) !important;
+}
+
+body.dark-theme .covidclean-card td:nth-child(1) {
+    color: #22e7f2 !important;
+    font-weight: 700;
+}
+
+body.dark-theme .covidclean-card td:nth-child(2) {
+    color: #cfe7ff !important;
+}
+
+body.dark-theme .covidclean-card td:nth-child(3) {
+    color: #dbeafe !important;
+}
+
+body.dark-theme .covidclean-card td:nth-child(4),
+body.dark-theme .covidclean-card td:nth-child(5),
+body.dark-theme .covidclean-card td:nth-child(6) {
+    color: #ffffff !important;
+    text-shadow: 0 0 6px rgba(79, 172, 254, 0.35);
+}
+
+
+/* column widths for covid clean table */
+
+body.dark-theme .covidclean-card th:nth-child(1),
+body.dark-theme .covidclean-card td:nth-child(1) {
+    width: 18%;
+}
+
+body.dark-theme .covidclean-card th:nth-child(2),
+body.dark-theme .covidclean-card td:nth-child(2) {
+    width: 18%;
+}
+
+body.dark-theme .covidclean-card th:nth-child(3),
+body.dark-theme .covidclean-card td:nth-child(3) {
+    width: 18%;
+}
+
+body.dark-theme .covidclean-card th:nth-child(4),
+body.dark-theme .covidclean-card td:nth-child(4) {
+    width: 15%;
+}
+
+body.dark-theme .covidclean-card th:nth-child(5),
+body.dark-theme .covidclean-card td:nth-child(5) {
+    width: 15%;
+}
+
+body.dark-theme .covidclean-card th:nth-child(6),
+body.dark-theme .covidclean-card td:nth-child(6) {
+    width: 16%;
+}
+
+
+/* =======================
+   USA COUNTY TABLE SPECIAL
+======================= */
+
+body.dark-theme .usacounty-card td:nth-child(1) {
+    color: #cfe7ff !important;
+    font-weight: 600;
+}
+
+body.dark-theme .usacounty-card td:nth-child(2) {
+    color: #22e7f2 !important;
+    font-weight: 700;
+}
+
+
+/* =======================
+   FULL GROUPED TABLE SPECIAL
+======================= */
+
+body.dark-theme .fullgrouped-card td:nth-child(1),
+body.dark-theme .fullgrouped-card td:nth-child(2) {
+    color: #eaf4ff !important;
+}
+
+body.dark-theme .fullgrouped-card td:nth-child(3),
+body.dark-theme .fullgrouped-card td:nth-child(4),
+body.dark-theme .fullgrouped-card td:nth-child(5),
+body.dark-theme .fullgrouped-card td:nth-child(6),
+body.dark-theme .fullgrouped-card td:nth-child(7),
+body.dark-theme .fullgrouped-card td:nth-child(8),
+body.dark-theme .fullgrouped-card td:nth-child(9) {
+    color: #ffffff !important;
+}
+
+
+/* =======================
+   PROFILE DROPDOWN DARK
+======================= */
+
+body.dark-theme .profile-dropdown {
+    background: rgba(12, 18, 30, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-theme .profile-dropdown-header {
+    background: rgba(255, 255, 255, 0.04);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+body.dark-theme .profile-dropdown-header h4 {
+    color: #f8fbff;
+}
+
+body.dark-theme .profile-dropdown-header p {
+    color: #9fb6d1;
+}
+
+body.dark-theme .dropdown-item {
+    background: transparent;
+    color: #e6f1ff !important;
+}
+
+body.dark-theme .dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #22d3ee !important;
+}

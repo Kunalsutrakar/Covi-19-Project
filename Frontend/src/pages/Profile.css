@@ -1,0 +1,139 @@
+/* PAGE LAYOUT */
+
+.profile-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 85vh;
+    padding: 20px;
+}
+
+
+/* CARD */
+
+.profile-card {
+    width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    background: linear-gradient( 135deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.4));
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    transition: all 0.3s ease;
+}
+
+
+/* DARK MODE CARD */
+
+body.dark-theme .profile-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), inset 0 0 10px rgba(255, 255, 255, 0.03);
+}
+
+
+/* AVATAR */
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #000;
+    margin: 0 auto 15px;
+    box-shadow: 0 8px 20px rgba(0, 242, 254, 0.3);
+}
+
+
+/* TITLE */
+
+.profile-card h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+/* INFO ROW */
+
+.profile-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.4);
+    transition: 0.3s;
+}
+
+
+/* DARK MODE ROW */
+
+body.dark-theme .profile-row {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+
+/* HOVER EFFECT */
+
+.profile-row:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* LABEL */
+
+.profile-row span {
+    font-size: 14px;
+    color: #666;
+}
+
+
+/* DARK LABEL */
+
+body.dark-theme .profile-row span {
+    color: #bbb;
+}
+
+
+/* VALUE */
+
+.profile-row strong {
+    font-size: 14px;
+    color: #2448d8;
+}
+
+
+/* DARK VALUE */
+
+body.dark-theme .profile-row strong {
+    color: #00f2fe;
+}
+
+
+/* OPTIONAL BUTTON (future edit profile) */
+
+.profile-btn {
+    margin-top: 20px;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    color: black;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profile-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 242, 254, 0.3);
+}

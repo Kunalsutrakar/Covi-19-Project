@@ -1,0 +1,243 @@
+.admin-countries-page {
+    min-height: 85vh;
+    padding: 24px;
+    background: linear-gradient(135deg, #eef4ff, #f8fbff);
+}
+
+.admin-countries-card {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 28px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 14px 40px rgba(37, 99, 235, 0.12);
+    border: 1px solid rgba(37, 99, 235, 0.08);
+}
+
+.admin-countries-header h2 {
+    margin-bottom: 8px;
+    color: #1e3a8a;
+}
+
+.admin-countries-header p {
+    margin-bottom: 20px;
+    color: #4b5563;
+}
+
+.admin-form {
+    margin-bottom: 24px;
+    padding: 20px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #f8fbff, #eef6ff);
+    border: 1px solid rgba(59, 130, 246, 0.12);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+}
+
+.form-grid input {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    font-size: 14px;
+    background: #ffffff;
+    color: #111827;
+    transition: all 0.25s ease;
+}
+
+.form-grid input::placeholder {
+    color: #6b7280;
+}
+
+.form-grid input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.form-actions button {
+    border: none;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.form-actions button:first-child {
+    background: linear-gradient(135deg, #3b82f6, #22d3ee);
+    color: #08111f;
+}
+
+.form-actions button:first-child:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(59, 130, 246, 0.22);
+}
+
+.cancel-btn {
+    background: #e5e7eb;
+    color: #1f2937;
+}
+
+.cancel-btn:hover {
+    background: #d1d5db;
+}
+
+.admin-toolbar {
+    margin-bottom: 20px;
+}
+
+.search-box {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    background: #ffffff;
+    color: #111827;
+}
+
+.search-box:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+}
+
+thead tr {
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+}
+
+th {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+tbody tr {
+    border-bottom: 1px solid #eef2f7;
+}
+
+tbody tr:hover {
+    background: #f8fbff;
+}
+
+td {
+    color: #1f2937;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: #22c55e;
+    color: white;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+}
+
+.message-text {
+    margin-top: 20px;
+    color: #374151;
+}
+
+
+/* DARK MODE */
+
+body.dark-theme .admin-countries-page {
+    background: transparent;
+}
+
+body.dark-theme .admin-countries-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+body.dark-theme .admin-countries-header h2 {
+    color: #eaf4ff;
+}
+
+body.dark-theme .admin-countries-header p,
+body.dark-theme .message-text {
+    color: #dbeafe;
+}
+
+body.dark-theme .admin-form {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-theme .form-grid input,
+body.dark-theme .search-box {
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+body.dark-theme .form-grid input::placeholder,
+body.dark-theme .search-box::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+body.dark-theme .cancel-btn {
+    background: #2a2f45;
+    color: #ffffff;
+}
+
+body.dark-theme .table-wrapper {
+    background: rgba(255, 255, 255, 0.03);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-theme td {
+    color: #eaf4ff;
+}
+
+body.dark-theme tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+body.dark-theme tbody tr:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
